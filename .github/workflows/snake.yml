@@ -9,12 +9,6 @@ jobs:
   snake:
     runs-on: ubuntu-latest
     steps:
-      - uses: Platane/snk@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/snake.svg?palette=github-light&color_snake=#8b5cf6
-            dist/snake-dark.svg?palette=github-dark&color_snake=#8b5cf6
       - uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
@@ -27,6 +21,12 @@ jobs:
           options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&theme=radical&hide_border=true
           path: dist/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?palette=github-light&color_snake=#8b5cf6
+            dist/snake-dark.svg?palette=github-dark&color_snake=#8b5cf6
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
