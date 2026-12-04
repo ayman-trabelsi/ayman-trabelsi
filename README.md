@@ -10,10 +10,10 @@ Je conçois et livre des applications fiables, du mobile au serveur. J'aime comp
 
 ### Projets
 
-**Floral** — Environnement de bureau Hyprland pour Arch Linux
+**Floral** — Environnement de bureau Hyprland pour Arch Linux<br>
 Trois thèmes, changement de thème en une touche, installation en un seul script.
 
-**Plateforme d'assistance routière en temps réel**
+**Plateforme d'assistance routière en temps réel**<br>
 Deux applications mobiles (client et prestataire) et un dashboard web d'administration en React. Communication temps réel via MQTT (HiveMQ), géolocalisation par zones Uber H3, validation des documents par IA, déploiement avec Docker et Jenkins.
 
 ---
