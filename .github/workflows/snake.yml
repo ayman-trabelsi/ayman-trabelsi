@@ -1,4 +1,4 @@
-name: Contribution snake
+name: Profile cards
 on:
   schedule: [{cron: "0 3 * * *"}]
   workflow_dispatch:
@@ -15,6 +15,18 @@ jobs:
           outputs: |
             dist/snake.svg?palette=github-light&color_snake=#8b5cf6
             dist/snake-dark.svg?palette=github-dark&color_snake=#8b5cf6
+      - uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&theme=radical&hide_border=true
+          path: dist/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&theme=radical&hide_border=true
+          path: dist/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output

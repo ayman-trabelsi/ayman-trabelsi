@@ -24,8 +24,8 @@ Deux applications mobiles (client et prestataire) et un dashboard web d'administ
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flutter,dart,kotlin,androidstudio,react,nextjs,angular,ts,threejs,nodejs,django,py,cs,cpp,postgres,mongodb,firebase,docker,jenkins,nginx,git,postman,arch,linux&perline=12&theme=dark">
-    <img alt="Technologies" src="https://skillicons.dev/icons?i=flutter,dart,kotlin,androidstudio,react,nextjs,angular,ts,threejs,nodejs,django,py,cs,cpp,postgres,mongodb,firebase,docker,jenkins,nginx,git,postman,arch,linux&perline=12&theme=light">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flutter%2Cdart%2Ckotlin%2Candroidstudio%2Creact%2Cnextjs%2Cangular%2Cts%2Cthreejs%2Cnodejs%2Cdjango%2Cpy%2Ccs%2Ccpp%2Cpostgres%2Cmongodb%2Cfirebase%2Cdocker%2Cjenkins%2Cnginx%2Cgit%2Cpostman%2Carch%2Clinux&perline=12&theme=dark">
+    <img alt="Technologies" src="https://skillicons.dev/icons?i=flutter%2Cdart%2Ckotlin%2Candroidstudio%2Creact%2Cnextjs%2Cangular%2Cts%2Cthreejs%2Cnodejs%2Cdjango%2Cpy%2Ccs%2Ccpp%2Cpostgres%2Cmongodb%2Cfirebase%2Cdocker%2Cjenkins%2Cnginx%2Cgit%2Cpostman%2Carch%2Clinux&perline=12&theme=light">
   </picture>
 </p>
 
@@ -45,14 +45,8 @@ Deux applications mobiles (client et prestataire) et un dashboard web d'administ
 ### 📊 Activité
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ayman-trabelsi&theme=tokyonight">
-    <img height="170" alt="GitHub stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ayman-trabelsi&theme=default">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ayman-trabelsi&theme=tokyonight">
-    <img height="170" alt="Langages principaux" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ayman-trabelsi&theme=default">
-  </picture>
+  <img height="170" alt="GitHub stats" src="https://raw.githubusercontent.com/ayman-trabelsi/ayman-trabelsi/refs/heads/output/stats.svg">
+  <img height="170" alt="Langages principaux" src="https://raw.githubusercontent.com/ayman-trabelsi/ayman-trabelsi/refs/heads/output/top-langs.svg">
 </p>
 
 <p align="center">
