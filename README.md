@@ -64,8 +64,8 @@ Deux applications mobiles (client et prestataire) et un dashboard web d'administ
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ayman-trabelsi/ayman-trabelsi/output/snake-dark.svg">
-    <img alt="Animation des contributions" src="https://raw.githubusercontent.com/ayman-trabelsi/ayman-trabelsi/output/snake.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ayman-trabelsi/ayman-trabelsi/refs/heads/output/snake-dark.svg">
+    <img alt="Animation des contributions" src="https://raw.githubusercontent.com/ayman-trabelsi/ayman-trabelsi/refs/heads/output/snake.svg">
   </picture>
 </p>
 
