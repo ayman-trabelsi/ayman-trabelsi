@@ -12,7 +12,7 @@ jobs:
       - uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&theme=radical&hide_border=true&disable_animations=true
+          options: username=${{ github.repository_owner }}&show_icons=true&hide=issues,contribs&theme=radical&hide_border=true&disable_animations=true
           path: dist/stats.svg
           token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
       - uses: stats-organization/github-readme-stats-action@v2
